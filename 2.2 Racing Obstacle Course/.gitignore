@@ -1,0 +1,10 @@
+# Unity generated folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+*.csproj
+*.sln
+*.user
